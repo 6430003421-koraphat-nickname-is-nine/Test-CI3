@@ -14,3 +14,80 @@
 .btn-primary:hover {
     background: #0056b3;
 }
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f6f9;
+}
+
+/* layout */
+.layout {
+    display: flex;
+}
+
+/* sidebar */
+.sidebar {
+    width: 220px;
+    background: linear-gradient(#4b4cf0, #6c63ff);
+    color: white;
+    height: 100vh;
+    padding: 20px;
+}
+
+.sidebar .logo {
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.sidebar li.active {
+    background: rgba(255,255,255,0.2);
+}
+
+/* main */
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* header */
+.header {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* cards */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 220px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card.green {
+    background: #28a745;
+    color: white;
+}
+
+.card.yellow {
+    background: #ffc107;
+    color: white;
+}
